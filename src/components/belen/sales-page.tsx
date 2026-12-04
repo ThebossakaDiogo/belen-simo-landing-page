@@ -463,7 +463,7 @@ export function SalesPage() {
                 <Button
                   variant="outline"
                   size="icon"
-                  aria-label="Depoimento anterior"
+                  aria-label="Testimonio anterior"
                   onClick={() => reviewRail.current?.scrollBy({ left: -340, behavior: "smooth" })}
                 >
                   <ChevronLeft />
