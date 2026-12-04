@@ -35,6 +35,7 @@
   --radius-xl: 8px;
 }
 :root {
+  --page-width: 450px;
   --background: oklch(0.986 0.009 85);
   --foreground: oklch(0.25 0.018 44);
   --card: oklch(1 0 0);
@@ -106,7 +107,7 @@
   }
 }
 .belen-page {
-  max-width: 1080px;
+  max-width: var(--page-width);
   margin: 0 auto;
   background: var(--background);
   box-shadow: var(--shadow-soft);
@@ -1052,7 +1053,7 @@
   bottom: 0;
   left: 50%;
   transform: translate(-50%, 110%);
-  width: min(100%, 1080px);
+  width: min(100%, var(--page-width));
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1111,12 +1112,8 @@
     transform: translateX(-50%);
   }
 }
-@media (min-width: 900px) {
-  .hero-section {
-    padding-top: 27px;
-  }
-}
-@media (max-width: 700px) {
+/* The reference uses the same narrow, mobile-first composition on every screen. */
+@media (min-width: 0px) {
   .belen-page {
     width: 100%;
   }
@@ -1124,7 +1121,7 @@
     padding: 49px 20px;
   }
   .hero-section {
-    padding: 15px 20px 24px;
+    padding: 22px 20px 24px;
   }
   .brand {
     font-size: 22px;
@@ -1134,20 +1131,20 @@
   }
   .hero-section h1 {
     font-size: 32px;
-    margin-top: 14px;
+    margin-top: 24px;
   }
   .hero-description {
-    font-size: 14px;
+    font-size: 18px;
     max-width: 330px;
-    margin-top: 12px;
+    margin-top: 20px;
   }
   .hero-subline {
-    font-size: 11px;
+    font-size: 13px;
   }
   .hero-photo {
-    width: 242px;
+    width: 360px;
     margin-top: 21px;
-    margin-bottom: 13px;
+    margin-bottom: 20px;
   }
   .hero-price strong {
     font-size: 49px;
