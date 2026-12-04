@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep the sales experience at `/`, with reusable sales UI under `src/components/belen`; the supplied reference is one long scrolling page.
+- Keep prices, notebook counts, guarantee and promotion timing in `src/lib/belen-offer.ts` with concrete offer tests so displayed conditions cannot drift.
+- Store uploaded and extracted media as asset pointers, and import their `.url` rather than embedding binaries.
+- Until checkout links are supplied, purchase selections show an honest unavailable-payment dialog; never simulate successful payment or delivery.
